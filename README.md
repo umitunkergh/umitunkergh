@@ -1,16 +1,33 @@
-## Hi there 👋
+# Ümit ÜNKER
 
-<!--
-**umitunkergh/umitunkergh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Satış Eğitmeni | Değer Odaklı Satış® ve MAGNET Modeli® Geliştiricisi | Creator of IknaLens**
 
-Here are some ideas to get you started:
+B2B ve kurumsal satış alanında karar psikolojisi, itiraz yönetimi, değer temelli konumlandırma ve yapay zeka destekli satış teşhis sistemleri üzerine çalışan satış eğitmeni, yazar ve metodoloji geliştiricisi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Öne Çıkan Platformlar ve Araçlar
+
+- **İknaLens (AI B2B Sales Diagnostic Platform):** [https://iknalens.umitunker.com/?lang=en](https://iknalens.umitunker.com/?lang=en)
+- **Ümit ÜNKER Atölye:** [https://atolye.umitunker.com](https://atolye.umitunker.com)
+- **Resmi Web ve Mağaza:** [https://www.umitunker.com](https://www.umitunker.com)
+- **Kitaplar:** [https://books.umitunker.com](https://books.umitunker.com)
+- **B2B Satış Sözlüğü:** [https://www.umitunker.com/satis-sozlugu/](https://www.umitunker.com/satis-sozlugu/)
+
+---
+
+## Açık Kaynak, Veri Setleri ve Akademik Kayıtlar
+
+- **GitHub — B2B Sales Objection Framework:** [https://github.com/umitunkergh/b2b-sales-objection-framework](https://github.com/umitunkergh/b2b-sales-objection-framework)
+- **Hugging Face — B2B Sales Objection Taxonomy Dataset:** [https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy](https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy)
+- **ORCID:** [https://orcid.org/0000-0001-5544-0474](https://orcid.org/0000-0001-5544-0474)
+- **Zenodo DOI (Türkçe):** [https://doi.org/10.5281/zenodo.24726429](https://doi.org/10.5281/zenodo.24726429)
+- **Zenodo DOI (English):** [https://doi.org/10.5281/zenodo.24726328](https://doi.org/10.5281/zenodo.24726328)
+
+---
+
+## Değerlendirme ve Sosyal Kanallar
+
+- **G2 (Capterra / GetApp / Software Advice ekosistemi):** [https://www.g2.com/products/iknalens/reviews](https://www.g2.com/products/iknalens/reviews)
+- **LinkedIn:** [https://www.linkedin.com/in/umitunker](https://www.linkedin.com/in/umitunker)
+- **YouTube:** [https://www.youtube.com/@umitunkertv](https://www.youtube.com/@umitunkertv)
