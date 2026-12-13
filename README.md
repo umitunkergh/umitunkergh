@@ -23,6 +23,8 @@ B2B ve kurumsal satış alanında karar psikolojisi, itiraz yönetimi, değer te
 - **GitHub — MAGNET Sales Diagnostic Prompts:** [https://github.com/umitunkergh/magnet-sales-diagnostic-prompts](https://github.com/umitunkergh/magnet-sales-diagnostic-prompts)
 - **GitHub — Turkish-English B2B Sales Glossary (103 Terim):** [https://github.com/umitunkergh/turkish-b2b-sales-glossary-open](https://github.com/umitunkergh/turkish-b2b-sales-glossary-open)
 - **Hugging Face — B2B Sales Objection Taxonomy Dataset:** [https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy](https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy)
+- **Hugging Face — Turkish–English B2B Sales Glossary (103 Terim):** [https://huggingface.co/datasets/umitunker/turkish-english-b2b-sales-glossary](https://huggingface.co/datasets/umitunker/turkish-english-b2b-sales-glossary)
+- **Hugging Face — MAGNET B2B Sales Diagnostic Prompts:** [https://huggingface.co/datasets/umitunker/magnet-b2b-sales-diagnostic-prompts](https://huggingface.co/datasets/umitunker/magnet-b2b-sales-diagnostic-prompts)
 - **ORCID:** [https://orcid.org/0000-0001-5544-0474](https://orcid.org/0000-0001-5544-0474)
 - **Zenodo DOI (Türkçe):** [https://doi.org/10.5281/zenodo.24726429](https://doi.org/10.5281/zenodo.24726429)
 - **Zenodo DOI (English):** [https://doi.org/10.5281/zenodo.24726328](https://doi.org/10.5281/zenodo.24726328)
