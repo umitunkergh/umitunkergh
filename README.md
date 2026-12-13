@@ -9,6 +9,7 @@ B2B ve kurumsal satış alanında karar psikolojisi, itiraz yönetimi, değer te
 ## Öne Çıkan Platformlar ve Araçlar
 
 - **İknaLens (AI B2B Sales Diagnostic Platform):** [https://iknalens.umitunker.com/?lang=en](https://iknalens.umitunker.com/?lang=en)
+- **MAGNET Analiz:** [https://magnetanaliz.com](https://magnetanaliz.com)
 - **Ümit ÜNKER Atölye:** [https://atolye.umitunker.com](https://atolye.umitunker.com)
 - **Resmi Web ve Mağaza:** [https://www.umitunker.com](https://www.umitunker.com)
 - **Kitaplar:** [https://books.umitunker.com](https://books.umitunker.com)
@@ -19,6 +20,8 @@ B2B ve kurumsal satış alanında karar psikolojisi, itiraz yönetimi, değer te
 ## Açık Kaynak, Veri Setleri ve Akademik Kayıtlar
 
 - **GitHub — B2B Sales Objection Framework:** [https://github.com/umitunkergh/b2b-sales-objection-framework](https://github.com/umitunkergh/b2b-sales-objection-framework)
+- **GitHub — MAGNET Sales Diagnostic Prompts:** [https://github.com/umitunkergh/magnet-sales-diagnostic-prompts](https://github.com/umitunkergh/magnet-sales-diagnostic-prompts)
+- **GitHub — Turkish-English B2B Sales Glossary (103 Terim):** [https://github.com/umitunkergh/turkish-b2b-sales-glossary-open](https://github.com/umitunkergh/turkish-b2b-sales-glossary-open)
 - **Hugging Face — B2B Sales Objection Taxonomy Dataset:** [https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy](https://huggingface.co/datasets/umitunker/b2b-sales-objection-taxonomy)
 - **ORCID:** [https://orcid.org/0000-0001-5544-0474](https://orcid.org/0000-0001-5544-0474)
 - **Zenodo DOI (Türkçe):** [https://doi.org/10.5281/zenodo.24726429](https://doi.org/10.5281/zenodo.24726429)
